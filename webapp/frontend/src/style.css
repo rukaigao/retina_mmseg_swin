@@ -1,0 +1,63 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto; }
+.page { padding: 18px; }
+.header { display: flex; gap: 16px; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; }
+h1 { margin: 0 0 6px 0; font-size: 22px; }
+.sub { margin: 0; color: #555; max-width: 720px; }
+
+.controls { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.fileBtn {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 10px 14px; border-radius: 10px;
+  background: #111; color: #fff; cursor: pointer; user-select: none;
+}
+.sliderWrap { min-width: 260px; }
+.sliderLabel { font-size: 12px; color: #333; margin-bottom: 6px; }
+
+.error { margin-top: 12px; padding: 10px; background: #ffe8e8; border: 1px solid #ffb0b0; border-radius: 10px; }
+.busy { margin-top: 12px; padding: 10px; background: #fff7da; border: 1px solid #ffe08a; border-radius: 10px; }
+
+.grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  border: 1px solid #e7e7e7;
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+.cardHead { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.caseName { font-weight: 700; }
+.caseId { color: #666; font-size: 12px; align-self: center; }
+
+.overlay {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #eee;
+}
+
+.dice {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+.diceItem { padding: 8px; border: 1px solid #eee; border-radius: 10px; }
+.diceKey { font-size: 11px; color: #666; }
+.diceVal { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; margin-top: 2px; }
+
+.btnRow { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
+.btn {
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: #111;
+  color: #fff;
+  text-decoration: none;
+  font-size: 12px;
+}
+.btn.ghost { background: #fff; color: #111; border: 1px solid #ddd; }
